@@ -1,0 +1,8 @@
+/demo
+/demo.exe
+/build/
+*.o
+*.obj
+.DS_Store
+Thumbs.db
+
